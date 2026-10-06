@@ -72,16 +72,26 @@ export class InventarioService {
   }
 
   async loadCajas(): Promise<void> {
-    const { data, error } = await this.supabase
-      .from(TABLE)
-      .select('album')
-      .eq('eliminado', false)
-      .not('album', 'is', null);
+    // Supabase devuelve como maximo 1000 filas por peticion: hay que paginar
+    // o las cajas insertadas al final quedan fuera de la lista.
+    const PAGE = 1000;
+    const albums = new Set<string>();
+    for (let from = 0; ; from += PAGE) {
+      const { data, error } = await this.supabase
+        .from(TABLE)
+        .select('album')
+        .eq('eliminado', false)
+        .not('album', 'is', null)
+        .order('id', { ascending: true })
+        .range(from, from + PAGE - 1);
 
-    if (!error && data) {
-      const unique = Array.from(new Set(data.map((row) => row.album as string)));
-      this.cajas.set(unique.sort((a, b) => a.localeCompare(b)));
+      if (error || !data) return;
+      data.forEach((row) => albums.add(row.album as string));
+      if (data.length < PAGE) break;
     }
+    this.cajas.set(
+      Array.from(albums).sort((a, b) => a.localeCompare(b, 'es', { numeric: true })),
+    );
   }
 
   async getByCaja(caja: string): Promise<Inventario[]> {
