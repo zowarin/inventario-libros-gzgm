@@ -35,7 +35,11 @@ def limpiar_titulo(crudo: str) -> str:
     """
     titulo = htmllib.unescape(crudo)
     titulo = re.sub(r"\s*·\s*.*$", "", titulo)
-    return titulo.strip()
+    titulo = titulo.strip()
+    # Algun album se llamo solo '48': sin esto saldria suelto, fuera de las cajas.
+    if titulo.isdigit():
+        titulo = f"Caja {titulo}"
+    return titulo
 
 
 def leer_album(url: str, sesion: requests.Session | None = None) -> dict:
