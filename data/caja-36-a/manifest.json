@@ -40,7 +40,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "JOSE RODRIGUEZ VALLEJO / IXCATL / EL ALGODON MEXICANO / 17 / stu",
-      "titulo": "IXCATL",
+      "titulo": "IXCATL, EL ALGODON MEXICANO",
       "titulo_confianza": 98.2
     },
     {
@@ -51,7 +51,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "LETRAS INDÍGENAS CONTEMPORÁNEAS / C / Tatei Yurienaka / y otros cuentos / huicholes / Cuento / Gabriel Pacheco / DIANA",
-      "titulo": "Tatei Yurienaka",
+      "titulo": "Tatei Yurienaka y otros cuentos huicholes",
       "titulo_confianza": 99.1
     },
     {
@@ -172,7 +172,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "RELIGIÓN You CULTURA / LOS EXVOTOS / DEL OCCIDENTE / DE MÉXICO / Marianne Bélard / Philippe Verrier",
-      "titulo": "RELIGIÓN You CULTURA LOS EXVOTOS DEL OCCIDENTE DE MÉXICO",
+      "titulo": "RELIGIÓN Y CULTURA: LOS EXVOTOS DEL OCCIDENTE DE MÉXICO",
       "titulo_confianza": 96.9
     },
     {
@@ -183,7 +183,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Leyes estatales / en materia del / patrimonio cultural / Julio César Olivé Negrete / Bolfy Cottom",
-      "titulo": "Leyes estatales",
+      "titulo": "Leyes estatales en materia del patrimonio cultural",
       "titulo_confianza": 94.9
     },
     {
@@ -205,7 +205,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "E 5 Jürgen Kurt Bruggemann / E 4 / E E ESTUDIOS / ENE NIE / ESTRATIGRAFICOS / 106 EN TLAPACOYA / C IV / ESTADO DE MEXICO / E 1973 / E / 11 116 / E / E 11 / CVII / E 7 / 59 / COLECCION / CIENTIFICA / Arqueología",
-      "titulo": "E E ESTUDIOS ESTRATIGRAFICOS 106 EN TLAPACOYA",
+      "titulo": "ESTUDIOS ESTRATIGRAFICOS EN TLAPACOYA, ESTADO DE MEXICO, 1973",
       "titulo_confianza": 96.0
     },
     {
@@ -216,7 +216,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "CAROLYN BAUS REED CZITROM / figurillas sólidas / de estils / colima / una / tipologia / 66 / COLECCION / CIENTIFICA / ARQUEOLOGIA",
-      "titulo": "figurillas sólidas de estils colima una",
+      "titulo": "figurillas sólidas de estilo colima: una tipología",
       "titulo_confianza": 89.5
     },
     {
@@ -227,7 +227,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "NÓMADAS Y y / SEDENTARIOS / en el Norte de México / HOMENAJE A BEATRIZ BRANIFF / D / UNIVERSIDAD NACIONAL AUTONOMA DE MEXICO INSTITUTO DE INVESTIGACIONES ANTROPOLOGICAS / INSTITUTO DE INVESTIGACIONES ESTÉTICAS INSTITUTO DE INVESTIGACIONES HISTORICAS",
-      "titulo": "NÓMADAS Y y SEDENTARIOS",
+      "titulo": "NÓMADAS Y SEDENTARIOS en el Norte de México",
       "titulo_confianza": 90.5
     },
     {
@@ -238,7 +238,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "00 / 8 BALAM / El jaguar a través de / los tiempos y los espacios / del universo maya / María del Carmen Valverde Valdés / 00 00 / UNIVERSIDAD NACIONAL AUTÓNOMA DE MÉXICO",
-      "titulo": "8 BALAM",
+      "titulo": "BALAM: El jaguar a través de los tiempos y los espacios del universo maya",
       "titulo_confianza": 71.1
     },
     {
@@ -249,7 +249,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "ETNOLOGIA / DE / AMERICA / WALTER KRICKEBERG / FONDO DE CULTURA ECONOMICA / 0",
-      "titulo": "ETNOLOGIA AMERICA",
+      "titulo": "ETNOLOGIA DE AMERICA",
       "titulo_confianza": 98.9
     },
     {
@@ -293,7 +293,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Ad E. JENSEN / MITO Y CULTO ENTRE / PUEBLOS PRIMITIVOS / ZZZZZZZZZZZZZZZZZZZZ / F",
-      "titulo": "ZZZZZZZZZZZZZZZZZZZZ",
+      "titulo": "MITO Y CULTO ENTRE PUEBLOS PRIMITIVOS",
       "titulo_confianza": 56.3
     },
     {
@@ -326,7 +326,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Benedict Anderson / COMUNIDADES IMAGINADES / Reflexiones sobre el origen y la difusión del nationalisme",
-      "titulo": "Benedict Anderson COMUNIDADES IMAGINADES Reflexiones sobre el origen y la difusión del nationalisme",
+      "titulo": "COMUNIDADES IMAGINADAS: Reflexiones sobre el origen y la difusión del nacionalismo",
       "titulo_confianza": 97.7
     }
   ],

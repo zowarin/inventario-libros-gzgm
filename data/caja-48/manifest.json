@@ -49,7 +49,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "LA DEL DE NEZAHUALCÓYOTL PASADO CONSTRUCCIÓN INDÍGENA A ALVA DE IXTLILXÓCHITL TEZCOCO / Patrick Lesbre / Mario Zamudio Vega / Traductor",
-      "titulo": "LA DEL DE NEZAHUALCÓYOTL PASADO CONSTRUCCIÓN INDÍGENA A ALVA DE IXTLILXÓCHITL TEZCOCO",
+      "titulo": "LA CONSTRUCCIÓN DEL PASADO INDÍGENA DE TEZCOCO: DE NEZAHUALCÓYOTL A ALVA IXTLILXÓCHITL",
       "titulo_confianza": 97.4
     },
     {
@@ -60,7 +60,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "EL AGUA EN / LA COSMOVISIÓN / Y TERAPÉUTICA / DE LOS PUEBLOS / INDÍGENAS DE MÉXICO / BIBLIOTECA BIBL DE LA MEDICINA / EXICANA / INSTITUTO NACIONAL INDIGENISTA ini",
-      "titulo": "LA COSMOVISIÓN Y TERAPÉUTICA DE LOS PUEBLOS INDÍGENAS DE MÉXICO",
+      "titulo": "EL AGUA EN LA COSMOVISIÓN Y TERAPÉUTICA DE LOS PUEBLOS INDÍGENAS DE MÉXICO",
       "titulo_confianza": 96.9
     },
     {
@@ -82,7 +82,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "A SUPERVIVENCIA DE / CUAUHTEMOC / 1519 520 1521 1532 400.00 1524 / 00 / ASUS / 69 / 73 75 / B / 15 / Lue Y y meta / bmlords / anikeninge / 72 / EDICIONES CRIMINALIA MEXICO",
-      "titulo": "CUAUHTEMOC",
+      "titulo": "LA SUPERVIVENCIA DE CUAUHTEMOC",
       "titulo_confianza": 98.9
     },
     {
@@ -137,7 +137,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "cuadernos / mesoamericana de arquitectura JABO / número 4 julio 1985 / UNAM / SEPTUAGE / AVASARIO 1910-1985 SIMO QUANTO DIVISIÓN DE ESTUDIOS DE POSGRADO FACULTAD DE ARQUITECTURA",
-      "titulo": "cuadernos mesoamericana de arquitectura JABO",
+      "titulo": "cuadernos de arquitectura mesoamericana",
       "titulo_confianza": 99.0
     },
     {
@@ -170,7 +170,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "LA POBLACION DE TEPIC / BAJO LA / ORGANIZACION / REGIONAL / 1530 1821 / PEDRO LOPEZ GONZALEZ / UNIVERSIDAD AUTONOMA DE NAYARIT",
-      "titulo": "ORGANIZACION REGIONAL",
+      "titulo": "LA POBLACION DE TEPIC, BAJO LA ORGANIZACION REGIONAL (1530-1821)",
       "titulo_confianza": 98.7
     },
     {
@@ -214,7 +214,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "histori i a / Miscelánea / de / artes aplicadas / María Esther Ciancas / Bárbara Meyer",
-      "titulo": "Miscelánea artes aplicadas",
+      "titulo": "Miscelánea de artes aplicadas",
       "titulo_confianza": 98.7
     },
     {
@@ -236,7 +236,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "ARQUEOLOGÍA / DEL OCCIDENTE Y NORTE DE MÉXICO / Eduardo Williams y Phil C. Weigand / EDITORES / EL COLEGIO DE MICHOACÁN",
-      "titulo": "ARQUEOLOGÍA",
+      "titulo": "ARQUEOLOGÍA DEL OCCIDENTE Y NORTE DE MÉXICO",
       "titulo_confianza": 94.8
     },
     {
@@ -247,7 +247,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "LA MUJER / AZTECA / Maria J. Rodriguez S.",
-      "titulo": "AZTECA",
+      "titulo": "LA MUJER AZTECA",
       "titulo_confianza": 98.0
     },
     {
@@ -291,7 +291,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "condiciones generales trabajo / de Instituto de Antropología Nacional / e Historia",
-      "titulo": "condiciones generales trabajo",
+      "titulo": "condiciones generales de trabajo",
       "titulo_confianza": 98.5
     },
     {
@@ -302,7 +302,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "F. Perinetti / Introducción / a la arqueologia / D / EFG / NCL",
-      "titulo": "F. Perinetti Introducción a la arqueologia",
+      "titulo": "Introducción a la arqueología",
       "titulo_confianza": 97.0
     }
   ],

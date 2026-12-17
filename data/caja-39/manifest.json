@@ -31,7 +31,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "THE WORLD'S GREAT / ARCHITECTURE / FROM THE PYRAMIDS TO MODERN TIMES",
-      "titulo": "ARCHITECTURE",
+      "titulo": "THE WORLD'S GREAT ARCHITECTURE: FROM THE PYRAMIDS TO MODERN TIMES",
       "titulo_confianza": 99.2
     },
     {
@@ -53,7 +53,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "MUSEO NACIONAL DE ANTROPOLOGIA / 1 / MESOAMERICA Y NORTE DE MEXICO / SIGLO IX XII / SEMINARIO DE ARQUEOLOGIA / WIGBERTO JIMENEZ MORENO / FEDERICA SODI MIRANDA / COORDINADORA / INSTITUTO NACIONAL DE ANTROPOLOGIA E HISTORIA",
-      "titulo": "MUSEO NACIONAL DE ANTROPOLOGIA",
+      "titulo": "MESOAMERICA Y NORTE DE MEXICO SIGLO IX-XII, 1",
       "titulo_confianza": 98.8
     },
     {
@@ -86,7 +86,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "UDEA / tradicional DE / ALA / TRADICIONES",
-      "titulo": "ALA",
+      "titulo": "JUDEA TRADICIONAL DE JALA",
       "titulo_confianza": 99.0
     },
     {
@@ -119,7 +119,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "LAS / MARAVILLAS / DEL / AGUA / Sonia Butze / Carlos Viramontes / Coordinadores",
-      "titulo": "LAS MARAVILLAS",
+      "titulo": "LAS MARAVILLAS DEL AGUA",
       "titulo_confianza": 96.5
     },
     {
@@ -174,7 +174,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "SANTA MARÍA / la / RE IBERA / y sus historias / Graciela Henríquez Escobar / Armando Hitzelin Égido Villarreal",
-      "titulo": "SANTA MARÍA RE IBERA",
+      "titulo": "SANTA MARÍA LA RIBERA y sus historias",
       "titulo_confianza": 84.8
     },
     {
@@ -185,7 +185,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Miradas / renovadas al / Occidente / indígena de / México / Ángel Aedo / Patricia Carot / Paulina Faba / Verónica Hernández / Marie Areti Hers",
-      "titulo": "renovadas al Occidente indígena de México",
+      "titulo": "Miradas renovadas al Occidente indígena de México",
       "titulo_confianza": 99.0
     },
     {

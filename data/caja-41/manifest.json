@@ -47,7 +47,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Agosto Octubre 2019 / Año 4 No. 18 / Plazas y jardines / de Guanajuato / H",
-      "titulo": "Plazas y jardines de Guanajuato",
+      "titulo": "Andares: Plazas y jardines de Guanajuato",
       "titulo_confianza": 98.7
     },
     {
@@ -69,7 +69,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Vol 7 No. 1 ANCIENT Spring 1996 / MESOAMERICA / INCLUDED IN THIS ISSUE / Reinterpreting the Great Pyramid of Cholula / Circular Architecture and Symbolic Boundaries in the Mixteca Sierra / Environmental Degradation and the Classic Maya Collapse at Copan / Ancient Maya Trading Ports and the Integration of Economies / Eastern Chajoma Cakchiquel Political Geography / Special Section Recent Research in the Lake Basins of Highland Jalisco / Architecture of the Teuchitlan Tradition of the Occidente / Formal Architecture and Settlement Organization in Ancient West Mexico / Una tumba de tiro en el sitio de Huitzilapa Jalisco / Limits of the Teuchitlan Tradition / Archaeological Interpretations of West Mexican Ceramic Art / Ceramic Mortuary Technology in the Valley of Atemajac / Sayula Basin Lifeways and Salt Flats of Central Jalisco / ▪Cambridge University Press▪",
-      "titulo": "MESOAMERICA",
+      "titulo": "ANCIENT MESOAMERICA Vol. 7, No. 1",
       "titulo_confianza": 99.2
     },
     {
@@ -102,7 +102,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Marzo Abril 2019 / Año.3 No. 16 / Andares / El arte visual / de Guanajuato / a través de sus / grandes exponentes / H",
-      "titulo": "Andares",
+      "titulo": "Andares: El arte visual de Guanajuato a través de sus grandes exponentes",
       "titulo_confianza": 87.1
     },
     {
@@ -113,7 +113,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Mayo Julio 2019 / Año 4 No. 17 / Andares / 1 / x / 10 / Templos y capillas / en el estado de Guanajuato / patrimonio al alcance de todos",
-      "titulo": "Andares",
+      "titulo": "Andares: Templos y capillas en el estado de Guanajuato",
       "titulo_confianza": 82.2
     },
     {
@@ -124,7 +124,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Mayo Julio 2019 / Año 4 No. 17 / Andares / A / Templos y capillas / en el estado de Guanajuato / trimonio al alcance de todos",
-      "titulo": "Andares",
+      "titulo": "Andares: Templos y capillas en el estado de Guanajuato",
       "titulo_confianza": 86.5
     },
     {
@@ -135,7 +135,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Octubre Diciembre 2017 / Año.2 No. 11 / Andares / HOHNICA / 0 / La M música / en Guanajuato / H",
-      "titulo": "Andares HOHNICA",
+      "titulo": "Andares: La música en Guanajuato",
       "titulo_confianza": 78.4
     },
     {
@@ -146,7 +146,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Octubre Diciembre 2017 / Año 2 No. 11 / Andares / HOHNICA / La música / en Guanajuato / H",
-      "titulo": "Andares HOHNICA",
+      "titulo": "Andares: La música en Guanajuato",
       "titulo_confianza": 87.6
     },
     {
@@ -157,7 +157,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Agosto Octubre 2019 / Ano 4 No. 18 / Plazas y jardines / de Guanajuato",
-      "titulo": "Plazas y jardines de Guanajuato",
+      "titulo": "Andares: Plazas y jardines de Guanajuato",
       "titulo_confianza": 99.0
     },
     {
@@ -168,7 +168,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Agosto Octubre 2018 / Año 3 No. 14 / Andares / Bebidas / de Guanajuato / H",
-      "titulo": "Andares",
+      "titulo": "Andares: Bebidas de Guanajuato",
       "titulo_confianza": 96.0
     },
     {
@@ -179,7 +179,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Agosto Octubre 2018 / Año 3 No. 14 / Andares / Bebidas / de Guanajuato / H",
-      "titulo": "Andares",
+      "titulo": "Andares: Bebidas de Guanajuato",
       "titulo_confianza": 91.3
     },
     {
@@ -190,7 +190,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Año 2 No. Andares 12 / Haciendas / en Guanajuato / H",
-      "titulo": "Haciendas",
+      "titulo": "Andares: Haciendas en Guanajuato",
       "titulo_confianza": 94.5
     },
     {
@@ -201,7 +201,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "triero Marzo 2018 / Año 2 No. Aydanes 12 / Haciendas / en Guanajuato / H",
-      "titulo": "Haciendas en Guanajuato",
+      "titulo": "Andares: Haciendas en Guanajuato",
       "titulo_confianza": 94.7
     },
     {
@@ -212,7 +212,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Julio- Septiembre 2017 / Año 2 No. 10 / Angoares / Tradición / gastronómica / en Guanajuato / H",
-      "titulo": "Angoares",
+      "titulo": "Andares: Tradición gastronómica en Guanajuato",
       "titulo_confianza": 56.2
     },
     {
@@ -223,7 +223,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Julio Septiembre 2016 / Año 1 No. 6 / Andares / Vestigios / arqueológicos / Grandes tesoros de Guanajuato",
-      "titulo": "Andares",
+      "titulo": "Andares: Vestigios arqueológicos",
       "titulo_confianza": 79.1
     },
     {
@@ -234,7 +234,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Julio Septiembre 2016 / Año 1 No. 6 / Andares / Vestigios / arqueológicos / Grandes tesoros de Guanajuato H",
-      "titulo": "Andares",
+      "titulo": "Andares: Vestigios arqueológicos",
       "titulo_confianza": 84.2
     },
     {
@@ -245,7 +245,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Noviembre 2018 Enero 2019 / Año 3 No. 15 / 0 / MUSEO / 600 DIEGO / RIVERA / Leyendas / 2018 de Guanajuato / H",
-      "titulo": "Leyendas",
+      "titulo": "Andares: Leyendas de Guanajuato",
       "titulo_confianza": 88.5
     },
     {
@@ -256,7 +256,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Noviembre 2018 Enero 2019 / Año 3 No. 15 / MUSEO / DIEGO / RIVERA / Pa Leyenda / 2018 de Guanajuato / H",
-      "titulo": "Pa Leyenda",
+      "titulo": "Andares: Leyendas de Guanajuato",
       "titulo_confianza": 61.0
     },
     {
@@ -267,7 +267,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "EL / LEVIATAN / ARQUEOLÓGICO / ANTROPOLOGÍA DE UNA / TRADICIÓN CIENTÍFICA EN / MÉXICO / LUIS / VÁZQUEZ / LEÓN / cnws",
-      "titulo": "LEVIATAN ARQUEOLÓGICO ANTROPOLOGÍA DE UNA TRADICIÓN CIENTÍFICA EN",
+      "titulo": "EL LEVIATÁN ARQUEOLÓGICO: ANTROPOLOGÍA DE UNA TRADICIÓN CIENTÍFICA EN MÉXICO",
       "titulo_confianza": 97.1
     },
     {
@@ -278,7 +278,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "ENSAYOS / DIÁLOGOS / CON EL / TERRITORIO / SIMBOLIZACIONES SOBRE EL ESPACIO EN LAS / CULTURAS INDÍGENAS DE MEXICO / II / Alicia M. Barabas / COORDINADORA / ETNOGRAFÍA DE LOS PUEBLOS / INDIGENAS DE MÉXICO",
-      "titulo": "DIÁLOGOS CON EL TERRITORIO",
+      "titulo": "DIÁLOGOS CON EL TERRITORIO II",
       "titulo_confianza": 97.4
     },
     {
@@ -289,7 +289,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "ENSAYOS / DIÁLOGOS / CON EL / TERRITORIO / SIMBOLIZACIONES SOBRE EL ESPACIO EN LAS / CULTURAS INDÍGENAS DE MÉXICO / III / Alicia M. Barabas / COORDINADORA / ETNOGRAFÍA DE LOS PUEBLOS / INDIGENAS DE MÉXICO",
-      "titulo": "DIÁLOGOS",
+      "titulo": "DIÁLOGOS CON EL TERRITORIO III",
       "titulo_confianza": 93.3
     },
     {
@@ -300,7 +300,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "DELIA PÉREZ GÓMEZ / COMPILADORA / MEMORIA DE LOS PREMIOS / ANUALES DEL INAH / 8 / o a / COLECCIÓN OBRA DIVERSA",
-      "titulo": "MEMORIA DE LOS PREMIOS",
+      "titulo": "MEMORIA DE LOS PREMIOS ANUALES DEL INAH",
       "titulo_confianza": 96.3
     },
     {
@@ -344,7 +344,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "CUADERNOS DE ESTUDIOS MICHOACANOS / 8000 AÑOS DE LA / CUENCA DE ZACAPU / EVOLUCIÓN DE LOS PAISAJES / Y PRIMEROS DESMONTES / Coordinador Científico / PIERRE PETREQUIN",
-      "titulo": "CUADERNOS DE ESTUDIOS MICHOACANOS",
+      "titulo": "8000 AÑOS DE LA CUENCA DE ZACAPU",
       "titulo_confianza": 91.5
     },
     {
@@ -388,7 +388,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "MATERIALES / PARA LA ARQUEOLOGIA DE / TEOTIHUACAN / 17 / JOSE L. / LORENZO / EDITOR",
-      "titulo": "TEOTIHUACAN",
+      "titulo": "MATERIALES PARA LA ARQUEOLOGIA DE TEOTIHUACAN",
       "titulo_confianza": 99.1
     },
     {
@@ -399,7 +399,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "003CCI0161 / 60 00 / 4 dias / for era les inf / EL CALENDARIO MEXICA / Y LA CRONOGRAFÍA / Rafael Tena / Instituto Nacional de Antropología e Historia",
-      "titulo": "for era les inf",
+      "titulo": "EL CALENDARIO MEXICA Y LA CRONOGRAFÍA",
       "titulo_confianza": 56.0
     },
     {

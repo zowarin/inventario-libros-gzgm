@@ -67,7 +67,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "A LA BÚSQUEDA / DEL SIGNIFICADO / DEL USO RITUAL / DE MANDIBULAS HUMANAS / Y ANIMALES EN MESOAMERICA / CUS Un estudio interdisciplinario / GUILHEM OLIVIER / XIMENA CHÁVEZ BALDERAS / DÍDAC SANTOS FITA",
-      "titulo": "A LA BÚSQUEDA DEL SIGNIFICADO DEL USO RITUAL DE MANDIBULAS HUMANAS",
+      "titulo": "A LA BÚSQUEDA DEL SIGNIFICADO DEL USO RITUAL DE MANDÍBULAS HUMANAS Y ANIMALES EN MESOAMÉRICA",
       "titulo_confianza": 97.5
     },
     {
@@ -188,7 +188,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "ARQUEOLOGÍA / Y ETNOHISTORIA / LA REGIÓN DEL LERMA / Eduardo Williams y Phil C. Weigand / Editores / EL COLEGIO DE MICHOACÁN / CENTRO DE INVESTIGACIÓN / EN MATEMÁTICAS",
-      "titulo": "ARQUEOLOGÍA",
+      "titulo": "ARQUEOLOGÍA Y ETNOHISTORIA: LA REGIÓN DEL LERMA",
       "titulo_confianza": 95.5
     },
     {
@@ -210,7 +210,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "HOMENAJE A / ROMAN PIÑA CHAN / Gua / 30S 16 / 00 / Hausser / Bonampak / NIVERSIDAD NACIONAL AUTOW / UNIVERSIDAD NACIONAL AUTONOMA DE MEXICO",
-      "titulo": "ROMAN PIÑA CHAN",
+      "titulo": "HOMENAJE A ROMAN PIÑA CHAN",
       "titulo_confianza": 98.8
     },
     {
@@ -243,7 +243,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "Ensayos sobre iconografía / Volumen I / Carmen Aguilera / 177 / OBRA DIVERSA / INSTITUTO NACIONAL DE ANTROPOLOGÍA E HISTORIA",
-      "titulo": "Ensayos sobre iconografía",
+      "titulo": "Ensayos sobre iconografía Volumen I",
       "titulo_confianza": 98.0
     },
     {
@@ -254,7 +254,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "Campesinos / Itinerantes / Colonización en el Trópico Ganadería Petrolero y de Urbanización México / 07 / SZUQ / Gustavo Verduzco / El Colegio de Michoacán",
-      "titulo": "Campesinos",
+      "titulo": "Campesinos Itinerantes",
       "titulo_confianza": 98.4
     }
   ],

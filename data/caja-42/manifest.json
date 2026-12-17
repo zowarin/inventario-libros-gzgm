@@ -53,7 +53,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "ENSAYOS / DIÁLOGOS / CON EL / TERRITORIO / PROCESIONES SANTUARIOS / Y PEREGRINACIONES / IV / Alicia M. Barabas / COORDINADORA / ETNOGRAFÍA DE LOS PUEBLOS / INDIGENAS DE MÉXICO",
-      "titulo": "DIÁLOGOS CON EL TERRITORIO",
+      "titulo": "DIÁLOGOS CON EL TERRITORIO IV",
       "titulo_confianza": 95.5
     },
     {
@@ -64,7 +64,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Angel Palerm / Agricultura / Sociedad / en / Mesoamérica / SEPSETENTAS",
-      "titulo": "Agricultura Sociedad",
+      "titulo": "Agricultura y Sociedad en Mesoamérica",
       "titulo_confianza": 93.5
     },
     {
@@ -86,7 +86,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "@julio montané / MARXISMO / Y ARQUEOLOGÍA / 58 / RRRR",
-      "titulo": "RRRR",
+      "titulo": "MARXISMO Y ARQUEOLOGÍA",
       "titulo_confianza": 62.0
     },
     {
@@ -152,7 +152,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "P. Rivet / Los origenes del / hombre americano / e / COLECCION POPULAR",
-      "titulo": "hombre americano",
+      "titulo": "Los orígenes del hombre americano",
       "titulo_confianza": 98.5
     },
     {
@@ -196,7 +196,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "BREVE / HISTORIA / DEL URBANISMO / FERNANDO CHUECA GOITIA / Alianza Editorial",
-      "titulo": "BREVE HISTORIA",
+      "titulo": "BREVE HISTORIA DEL URBANISMO",
       "titulo_confianza": 98.4
     },
     {
@@ -207,7 +207,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Internados / Ensayos sobre la situación / social de los enfermos / mentales / Erving Goffman / Amorrortu editores",
-      "titulo": "Internados",
+      "titulo": "Internados: Ensayos sobre la situación social de los enfermos mentales",
       "titulo_confianza": 96.4
     },
     {
@@ -218,7 +218,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "CODICE / AUBIN / CODICE DE 1576",
-      "titulo": "CODICE",
+      "titulo": "CODICE AUBIN",
       "titulo_confianza": 95.8
     },
     {
@@ -273,7 +273,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "MANUEL GAMIO / FORIANDO / PATRIA / PRÓLOGO / DE / JUSTINO FERNÁNDEZ / EDITORIAL PORRÚA S. A. / AV REPÚBLICA ARGENTINA 15. MÉXICO 1992 / SEPAN CUANTOS NÚM 368",
-      "titulo": "FORIANDO PATRIA",
+      "titulo": "FORJANDO PATRIA",
       "titulo_confianza": 90.7
     },
     {
@@ -306,7 +306,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "REVISTA MEXICANA / DE ESTUDIOS ANTROPOLOGICOS / RMEA TOMO XXV 1979",
-      "titulo": "REVISTA MEXICANA DE ESTUDIOS ANTROPOLOGICOS",
+      "titulo": "REVISTA MEXICANA DE ESTUDIOS ANTROPOLOGICOS TOMO XXV 1979",
       "titulo_confianza": 98.3
     },
     {
@@ -328,7 +328,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "g 000 / Comunidades D. indígenas frente / 000 a la ciudad de México / Pa / Tenochtitlan y Tlatelolco / sus pueb y barrios 1812 1919 / Andrés Lira / P / P / 035 / 630 / 0000 / EL COLEGIO DE MEXICO / EL COLEGIO DE MICHOACAN",
-      "titulo": "g 000 Comunidades D. indígenas frente",
+      "titulo": "Comunidades indígenas frente a la ciudad de México",
       "titulo_confianza": 88.3
     },
     {
@@ -339,7 +339,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "An Archaeological / Guide to Central / Southern Mexico / JOYCE KELLY",
-      "titulo": "An Archaeological",
+      "titulo": "An Archaeological Guide to Central & Southern Mexico",
       "titulo_confianza": 97.8
     },
     {
@@ -350,7 +350,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "THOMAS CALVO / GUADALAJARA Y SU REGION / EN EL SIGLO XVII / POBLACION Y ECONOMIA / ADICIONAL / GUADALAJARA 450 ANOS / AYUNTAMIENTO DE GUADALAJARA",
-      "titulo": "ADICIONAL",
+      "titulo": "GUADALAJARA Y SU REGION EN EL SIGLO XVII: POBLACION Y ECONOMIA",
       "titulo_confianza": 64.8
     }
   ],

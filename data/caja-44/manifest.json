@@ -30,7 +30,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Regiones / REVISTA INTERDISCIPLINARIA EN ESTUDIOS REGIONALES / Cultura Territorio Educación y / Política diversidad regional y / agenda para la reflexión los / debates y las propuestas / ELOP / CONTACTO LINGÜÍSTICO ENTRE OTOMI Y OTRAS LENGUAS EN / EL NORTE DE PUEBLA / TOPONIMIA MATLATZINCA / 1514 / No. 15 LA CIVILIDAD COMO CAPITAL DE LA BUENA DEMOCRACIA / OTOÑO 2005 / ISSN 0166-9311",
-      "titulo": "Regiones",
+      "titulo": "Regiones No. 15: Cultura, Territorio, Educación y Política",
       "titulo_confianza": 94.6
     },
     {
@@ -52,7 +52,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "CHALCHIHUITE PIEDRA / LUNA / CANA FLOR / FUEGO / CARACOL / HASTORAR GRRFALR / OLLA DE PULQUE / CORAZON / MEXICA / H ESPINAS MAGUEY / CASA / COECE / PLUMAS / Luis Chávez Orozco / XONECUILLI B / PERRO / CERRO / AGUA CON LA CANOA SILLA",
-      "titulo": "HASTORAR GRRFALR",
+      "titulo": "HISTORIA GRAFICA MEXICA",
       "titulo_confianza": 65.5
     },
     {
@@ -85,7 +85,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "PUNTAS DE PROYECTIL / CATALOGO / MUSEO REGIONAL / UJED / ALU / DR.JESUS F. LAZALDE",
-      "titulo": "ALU",
+      "titulo": "PUNTAS DE PROYECTIL: CATALOGO",
       "titulo_confianza": 63.6
     },
     {
@@ -107,7 +107,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "MARINA ANGUIANO / NAYARIT / COSTA Y ALTIPLANICIE / EN EL MOMENTO / DEL CONTACTO / X / X Le New / C / UNIVERSIDAD NACIONAL AUTÓNOMA DE MÉXICO",
-      "titulo": "NAYARIT",
+      "titulo": "NAYARIT: COSTA Y ALTIPLANICIE EN EL MOMENTO DEL CONTACTO",
       "titulo_confianza": 97.9
     },
     {
@@ -140,7 +140,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Seis ciudades antiguas de / Mesoamérica / Sociedad y medio ambiente",
-      "titulo": "Mesoamérica",
+      "titulo": "Seis ciudades antiguas de Mesoamérica: Sociedad y medio ambiente",
       "titulo_confianza": 98.9
     },
     {
@@ -162,7 +162,7 @@
       "rotacion": 270,
       "rotacion_confianza": "alta",
       "texto_ocr": "constelaciones / de lo imposible irma / grizá",
-      "titulo": "constelaciones de lo imposible irma grizá",
+      "titulo": "constelaciones de lo imposible",
       "titulo_confianza": 98.1
     },
     {
@@ -173,7 +173,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "CUADERNOS DE ESTUDIOS MICHOAC M ICHOACANOS / 7 / ENTRE ZACAPU / Y RÍO LERMA / CULTURAS EN UNA ZONA FRONTERIZA / BRIGITTE FAUGÈRE KALFON",
-      "titulo": "CUADERNOS DE ESTUDIOS MICHOAC M ICHOACANOS",
+      "titulo": "ENTRE ZACAPU Y RÍO LERMA: CULTURAS EN UNA ZONA FRONTERIZA",
       "titulo_confianza": 95.3
     },
     {
@@ -206,7 +206,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "obras J. MELVILLE HERSKOVITS / sus / 2 / HOMBRE / EL CULTURA ECONOMICA FONDO DE",
-      "titulo": "HOMBRE",
+      "titulo": "EL HOMBRE y sus obras",
       "titulo_confianza": 98.3
     }
   ],

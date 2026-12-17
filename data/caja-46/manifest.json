@@ -39,7 +39,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "Biografia del / Poder RINCON DE SEP / I / Místico Porfirio de la autoridad Díaz El Emiliano amor a la Zapata tierra / Francisco I. Madero Francisco Villa / Místico de la libertad Entre el ángel y el fierro / Enrique Krauze / cometas / convidados",
-      "titulo": "Biografia del",
+      "titulo": "Biografía del Poder I",
       "titulo_confianza": 94.7
     },
     {
@@ -50,7 +50,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "ESECODEMADO / ELYCEVICIADECO / RVZARVEL / BARAAMU / de nuestros RELS SA FYCIO / TESOROS / y sus custodios LELVLE / HISTORIA Y LEYENDAS / TALLO ELA",
-      "titulo": "TESOROS",
+      "titulo": "de nuestros TESOROS y sus custodios: HISTORIA Y LEYENDAS",
       "titulo_confianza": 80.1
     },
     {
@@ -61,7 +61,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "ee / editorial cosmos / 2 EL LIENZO DE / TLAXCALA / TEXTO DE ALFREDO CHAVERO",
-      "titulo": "TLAXCALA",
+      "titulo": "EL LIENZO DE TLAXCALA",
       "titulo_confianza": 97.6
     },
     {
@@ -72,7 +72,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "françois borel / FOTOGRAMETRIA / ESCUELA NACIONAL DE / CONSERVACION RESTAURACION Y / MUSEOGRAFIA MANUEL DEL CASTILLO NEGRETE / CHURUBUSCO 1979",
-      "titulo": "françois borel",
+      "titulo": "FOTOGRAMETRIA",
       "titulo_confianza": 97.5
     },
     {
@@ -105,7 +105,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "La cultura asediada / espacio e historia en el trópico veracruzano / el caso del Totonacapan / Benjamín Ortiz Espejel / Instituto de / WILL / Ecología A. C. / ciesas",
-      "titulo": "espacio e historia en el trópico veracruzano el caso del Totonacapan",
+      "titulo": "La cultura asediada: espacio e historia en el trópico veracruzano (el caso del Totonacapan)",
       "titulo_confianza": 99.0
     },
     {
@@ -127,7 +127,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "88 / 9 8 / kne holy / quets en he / APUNTES SOBRE EL ACERVO DE LA CERAMOTECA / qq / 12 +15078244 A DEL CENTRO INAH NAYARIT / 35 / 38- 33 / 31 / 29- / 27 / 25 / 23- / 21 / 19 / 17 / 15 / 13 / Lorena Gámez Eternod",
-      "titulo": "APUNTES SOBRE EL ACERVO DE LA CERAMOTECA",
+      "titulo": "APUNTES SOBRE EL ACERVO DE LA CERAMOTECA DEL CENTRO INAH NAYARIT",
       "titulo_confianza": 99.0
     },
     {
@@ -149,7 +149,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "Arqueometría y Caracterización de / Materiales Arqueológicos / IV / Arqueología / de / Aragones Taller Celsa Taller Celsa 1 de de 2 la la pasta pasta / Instituto / del J. C. Pérez Aguarod Arantegui Otal / Cuadernos M.P. M.J. Lapuente M. Feliú Pernot Ortega Mercadal / Teruel 1996",
-      "titulo": "Arqueología",
+      "titulo": "Arqueometría y Caracterización de Materiales Arqueológicos",
       "titulo_confianza": 93.1
     },
     {
@@ -160,7 +160,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "Carolyn Baus de Czitrom Los perros de la antigua / provincia de Colima / Colección Catálogos de Museos / Instituto Nacional de Antropología e Historia",
-      "titulo": "Carolyn Baus de Czitrom Los perros de la antigua provincia de Colima",
+      "titulo": "Los perros de la antigua provincia de Colima",
       "titulo_confianza": 98.8
     },
     {
@@ -182,7 +182,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "suplemento comunicaciones Puebla Tlaxcala Proyecto ARQUEOLOGICO PUEBLA EL PROYECTO VOLUMEN ANGEL TLAXCALA UNO coordinador GARCIA COOK / FUNDACION ALEMANA PARA LA INVESTIGACION CIENTIFICA 111/1976",
-      "titulo": "suplemento comunicaciones Puebla Tlaxcala Proyecto ARQUEOLOGICO PUEBLA EL PROYECTO VOLUMEN ANGEL TLAXCALA UNO coordinador GARCIA COOK FUNDACION ALEMANA PARA LA INVESTIGACION CIENTIFICA 111/1976",
+      "titulo": "EL PROYECTO ARQUEOLOGICO PUEBLA-TLAXCALA (VOLUMEN UNO)",
       "titulo_confianza": 98.6
     },
     {
@@ -193,7 +193,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "WILD WONDERFUL / NATURE UP CLOSE IN THE BOTANICAL GARDEN / EL CHARCO DEL INGENIO SAN MIGUEL DE ALLENDE / Walter L. Meagher Wayne Colony",
-      "titulo": "WILD WONDERFUL",
+      "titulo": "WILD & WONDERFUL",
       "titulo_confianza": 96.5
     },
     {
@@ -215,7 +215,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "documentos / Esfera Grupo de de las Información Artes Visuales / LA MICROBIOLOGIA EN EL ARTE / Centro Nacional de Conservación / Restauración y Museología / 9/87",
-      "titulo": "documentos",
+      "titulo": "documentos 9/87: LA MICROBIOLOGIA EN EL ARTE",
       "titulo_confianza": 98.8
     },
     {
@@ -226,7 +226,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "MINISTERIO DE CULTURA / CENTRO NACIONAL DE CONSERVACION RESTAURACION Y MUSEOLOGIA / DOCUMENTOS / 1/88 / ARQUEOLOGIA",
-      "titulo": "DOCUMENTOS",
+      "titulo": "DOCUMENTOS 1/88: ARQUEOLOGIA",
       "titulo_confianza": 95.7
     },
     {
@@ -237,7 +237,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "Morales Guanajuato / y la tradición / Chupicuaro / Beatriz Braniff C. / COLECCIÓN CIENTÍFICA",
-      "titulo": "Chupicuaro",
+      "titulo": "Morales, Guanajuato, y la tradición Chupícuaro",
       "titulo_confianza": 93.8
     },
     {
@@ -248,7 +248,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "Primer foro / de / Arqueología / de / Chiapas / Cazadores Recolectores Pescadores / Agricultores tempranos / 4 / chiapas / Tuxtla Gutiérrez Chiapas / Agosto de 1990",
-      "titulo": "Primer foro",
+      "titulo": "Primer foro de Arqueología de Chiapas",
       "titulo_confianza": 72.2
     },
     {
@@ -259,7 +259,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "FRANÇOISE BAGOT / Normas para la representación de las / formas y decoraciones de las vasijas / el / Dibujo / ARQUEOLÓGICO / La cerámica",
-      "titulo": "Dibujo ARQUEOLÓGICO",
+      "titulo": "el Dibujo ARQUEOLÓGICO: La cerámica",
       "titulo_confianza": 95.2
     },
     {
@@ -281,7 +281,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "MARÍA ENGRACIA VALLEJO COORDINADORA / EDUCACIÓN / Y / MUSEOS / EXICO / COLECCIÓN OBRA VARIA",
-      "titulo": "EDUCACIÓN MUSEOS",
+      "titulo": "EDUCACIÓN Y MUSEOS",
       "titulo_confianza": 96.1
     },
     {
@@ -303,7 +303,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "Florencia / Culler / estudio / W / de la / cerámica / hispánica / y moderná / de tlaxcala puebla / COLECCIÓN / CIENTIFICA 103 / Arqueologia",
-      "titulo": "Florencia Culler",
+      "titulo": "estudio de la cerámica hispánica y moderna de tlaxcala-puebla",
       "titulo_confianza": 79.3
     },
     {
@@ -314,7 +314,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "Ja / na 309 gu / MARIA JOSE CON URIBE / francesa / COLECCION / CIENTIFICA / Arqueología 100",
-      "titulo": "francesa",
+      "titulo": "laguna francesa",
       "titulo_confianza": 90.0
     }
   ],

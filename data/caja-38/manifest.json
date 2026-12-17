@@ -49,7 +49,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "REVISTA DE LA COORDINACIÓN NACIONAL DE ARQUEOLOGÍA / ARQUEOLOGÍA SEGUNDA ÉPOCA ENERO ABRIL 2015 / De la Huasteca / 50 De la Sierra Gorda queretana a la sierra / y sus habitantes primigenios / Exploraciones de sondeo / en Tuzapan Veracruz / La cremación humana / en Ixcateopan Guerrero / El murciélago y su relación / con Xipe Tótec y Venus / Tres temazcales mayas / en Acanmul Edzná y Oxkintok / Química o color / comparación y clasificación / de obsidiana de Tepeticpac / Destrucción de símbolos de poder / en Cantona Puebla / Cinco tesis sobre / el juego de pelota / Restos escultóricos en / INSTITUTO NACIONAL DE ANTROPOLOGÍA E HISTORIA la Alameda de 1775",
-      "titulo": "REVISTA DE LA COORDINACIÓN NACIONAL DE ARQUEOLOGÍA",
+      "titulo": "ARQUEOLOGÍA 50: REVISTA DE LA COORDINACIÓN NACIONAL DE ARQUEOLOGÍA",
       "titulo_confianza": 98.7
     },
     {
@@ -60,7 +60,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "REVISTA DE LA COORDINACIÓN NACIONAL DE ARQUEOLOGÍA / ARQUEOLOGÍA SEGUNDA ÉPOCA DICIEMBRE DE 2016 / 51 Las el canchas arte Avance rupestre Toluquilla de juego evangelizador de Guanajuato de Querétaro pelota en en / Una aldea del periodo / Formativo en Tlalpan / Mantenimiento arqueológico / de El Santuario Cerro de / la Estrella Iztapalapa / Cerámica oaxaqueña / de Tlailotlacan Teotihuacán / Muerte en Tlailotlacan Teotihuacán / Orígenes de la obsidiana / de Cantona Puebla / Arqueología de Punta Diamante / Puerto Márquez Guerrero / Instrumentos de molienda / en El Manati / Algunos ejemplos de almenas mayas / Manoplas candados rieles y otros / objetos asociados al juego de pelota / Reflexiones sobre la conciencia / y origen del pensamiento religioso / Corporalidad de niños adolescentes / y jóvenes mazahuas y otomies / del noroeste del Estado de México",
-      "titulo": "REVISTA DE LA COORDINACIÓN NACIONAL DE ARQUEOLOGÍA",
+      "titulo": "ARQUEOLOGÍA 51: REVISTA DE LA COORDINACIÓN NACIONAL DE ARQUEOLOGÍA",
       "titulo_confianza": 99.0
     },
     {
@@ -71,7 +71,7 @@
       "rotacion": 180,
       "rotacion_confianza": "por-album",
       "texto_ocr": "Tradiciones / arqueológicas",
-      "titulo": "arqueológicas",
+      "titulo": "Tradiciones arqueológicas",
       "titulo_confianza": 98.7
     },
     {
@@ -93,7 +93,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "PROGRAMA DE EMPLEO TEMPORAL / DESTINADO AL PATRIMONIO CULTURAL / MEMORIA / 2011 / Instituto Nacional de Antropología e Historia",
-      "titulo": "MEMORIA",
+      "titulo": "PROGRAMA DE EMPLEO TEMPORAL DESTINADO AL PATRIMONIO CULTURAL: MEMORIA 2011",
       "titulo_confianza": 98.6
     },
     {
@@ -104,7 +104,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "MÉXICO TENOCHTITLAN / SU ESPACIO Y TIEMPO / SAGRADOS / O / MIGUEL LEÓN PORTILLA",
-      "titulo": "MÉXICO TENOCHTITLAN",
+      "titulo": "MÉXICO-TENOCHTITLAN: SU ESPACIO Y TIEMPO SAGRADOS",
       "titulo_confianza": 97.5
     },
     {
@@ -115,7 +115,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "MEMORIAS / SAN MIGUEL DE ALLENDE / CRUCE DE CAMINOS / I EL PASADO / II EL PRESENTE",
-      "titulo": "CRUCE DE CAMINOS",
+      "titulo": "SAN MIGUEL DE ALLENDE: CRUCE DE CAMINOS",
       "titulo_confianza": 96.3
     },
     {
@@ -126,7 +126,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "GUANAJUATO / ARQUEOLOGÍA / REVELADA / EXPOSICIÓN TEMPORAL / Sala Luis García Guerrero / Jul 11 Oct 25.2015 / de Instituto la Cultura de Guanajuato Estatal Estatal 75 ANIVERSARIO INAH gto compromiso orgullo de todos y culturalguanajuato FORUM arte MUSEO de Guanajuato e DE historia / Gobierno del Estado de Guanajuato Forum Cultural Guanajuato",
-      "titulo": "REVELADA",
+      "titulo": "GUANAJUATO: ARQUEOLOGÍA REVELADA",
       "titulo_confianza": 98.1
     },
     {
@@ -247,7 +247,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "MOMIAS / ILUSIONES DE / VIDA ETERNA",
-      "titulo": "MOMIAS",
+      "titulo": "MOMIAS: ILUSIONES DE VIDA ETERNA",
       "titulo_confianza": 98.0
     },
     {
@@ -280,7 +280,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "1 / ARQUEOLOGÍA QUÉ RESULTADOS DE Y Luis SALVAMENTO ES ALGUNAS ESO Alberto DE DE LA PROPUESTAS López UNA EN ARQUEOLOGÍA ENCUESTA MÉXICO Wario / DE EFF / CUADERNOS Diamis SEPTIEMBRE DE 2005 CAMPO",
-      "titulo": "DE EFF",
+      "titulo": "¿QUÉ ES ESO DE LA ARQUEOLOGÍA DE SALVAMENTO EN MÉXICO? RESULTADOS DE UNA ENCUESTA Y ALGUNAS PROPUESTAS",
       "titulo_confianza": 78.1
     },
     {
@@ -302,7 +302,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "a 100 años / de su descubrimiento / ALTA VISTA / Arqueólogos José Humberto Medina González y Baudelina L. García Uranga",
-      "titulo": "ALTA VISTA",
+      "titulo": "ALTA VISTA: a 100 años de su descubrimiento",
       "titulo_confianza": 96.1
     }
   ],

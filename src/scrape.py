@@ -39,6 +39,8 @@ def limpiar_titulo(crudo: str) -> str:
     # Algun album se llamo solo '48': sin esto saldria suelto, fuera de las cajas.
     if titulo.isdigit():
         titulo = f"Caja {titulo}"
+    # 'Caja51' -> 'Caja 51'
+    titulo = re.sub(r"^(caja)(?=\d)", r"\1 ", titulo, flags=re.IGNORECASE)
     return titulo
 
 

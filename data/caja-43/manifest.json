@@ -68,7 +68,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "CONSEJO DE ARQUEOLOGÍA / Boletín / 1989 / Instituto Nacional de Antropología e Historia / 242 INV",
-      "titulo": "CONSEJO DE ARQUEOLOGÍA",
+      "titulo": "CONSEJO DE ARQUEOLOGÍA: Boletín 1989",
       "titulo_confianza": 98.0
     },
     {
@@ -79,7 +79,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "www / www / 22Tje tT 8 T 2 2 +2+ / g2kegtEB APUNTES SOBRE EL ACERVO DE LA CERAMOTECA / DEL CENTRO INAH NAYARIT / 35 / 33- / 31 / 29 / 27 / 25 / 23 / 21 / 19 / 17 / 15 / 13 / 7 / Lorena Gámez Eternod",
-      "titulo": "g2kegtEB APUNTES SOBRE EL ACERVO DE LA CERAMOTECA",
+      "titulo": "APUNTES SOBRE EL ACERVO DE LA CERAMOTECA DEL CENTRO INAH NAYARIT",
       "titulo_confianza": 98.4
     },
     {
@@ -90,7 +90,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "IZ CUINA PAN / SALA PERMANENTE / COLECCIÓN ARQUELÓGICA MALO ZOZAYA",
-      "titulo": "IZ CUINA PAN",
+      "titulo": "IZCUINAPAN: SALA PERMANENTE",
       "titulo_confianza": 98.7
     },
     {
@@ -101,7 +101,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "IZCUINA PAN / SALA PERMANENTE / COLECCIÓN ARQUELÓGICA MALO ZOZAYA",
-      "titulo": "IZCUINA PAN SALA PERMANENTE",
+      "titulo": "IZCUINAPAN: SALA PERMANENTE",
       "titulo_confianza": 98.4
     },
     {
@@ -112,7 +112,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "IZCUINA PAN / SALA PERMANENTE / COLECCIÓN ARQUELÓGICA MALO ZOZAYA",
-      "titulo": "IZCUINA PAN",
+      "titulo": "IZCUINAPAN: SALA PERMANENTE",
       "titulo_confianza": 98.9
     },
     {
@@ -123,7 +123,7 @@
       "rotacion": 90,
       "rotacion_confianza": "alta",
       "texto_ocr": "irma / constelaciones / de lo imposible grizá",
-      "titulo": "irma constelaciones de lo imposible grizá",
+      "titulo": "constelaciones de lo imposible",
       "titulo_confianza": 97.9
     },
     {
@@ -134,7 +134,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "MUSEO NACIONAL DE ANTROPOLOGIA / 2 / MESOAMERICA Y NORTE DE MEXICO / SIGLO IX XII / SEMINARIO DE ARQUEOLOGIA / WIGBERTO JIMENEZ MORENO / FEDERICA SODI MIRANDA / COORDINADORA / INSTITUTO NACIONAL DE ANTROPOLOGIA E HISTORIA / 234 INU",
-      "titulo": "MUSEO NACIONAL DE ANTROPOLOGIA",
+      "titulo": "MESOAMERICA Y NORTE DE MEXICO SIGLO IX-XII, 2",
       "titulo_confianza": 98.9
     },
     {
@@ -145,7 +145,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Futer istoria del Segundo Congreso / Constitucional de la República / Mexicana que funcionó en los años / de 1861 62 y 63 / Tomo 2 / Felipe Buenrostro",
-      "titulo": "Futer istoria del Segundo Congreso Constitucional de la República",
+      "titulo": "Historia del Segundo Congreso Constitucional de la República Mexicana que funcionó en los años de 1861, 62 y 63, Tomo 2",
       "titulo_confianza": 98.8
     },
     {
@@ -156,7 +156,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "istoria del Segundo Congreso / Constitucional de la República / Mexicana que funcionó en los años / de 1861 62 y 63 / Tomo 1 / Felipe Buenrostro",
-      "titulo": "istoria del Segundo Congreso Constitucional de la República Mexicana que funcionó en los años de 1861 62 y 63",
+      "titulo": "Historia del Segundo Congreso Constitucional de la República Mexicana que funcionó en los años de 1861, 62 y 63, Tomo 1",
       "titulo_confianza": 98.7
     },
     {
@@ -266,7 +266,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "ATOTONILCO / y Pocasangre / José de Santiago Silva / Arquitectura de la Fe",
-      "titulo": "y Pocasangre",
+      "titulo": "ATOTONILCO: Alfaro y Pocasangre",
       "titulo_confianza": 91.7
     }
   ],

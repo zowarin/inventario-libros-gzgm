@@ -38,7 +38,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "El templo parroquial / de Santa Fe / Luis Serrano Espinoza / Arquitectura de la Fe",
-      "titulo": "El templo parroquial",
+      "titulo": "El templo parroquial de Santa Fe",
       "titulo_confianza": 99.3
     },
     {
@@ -49,7 +49,7 @@
       "rotacion": 90,
       "rotacion_confianza": "alta",
       "texto_ocr": "DE EL TEMPLO SAHAGÚN AGUSTINO EN SALAMANCA DE SAN JUAN José de Santiago Silva / Arquitectura / de / la / Fe / INR",
-      "titulo": "Arquitectura",
+      "titulo": "EL TEMPLO AGUSTINO DE SAN JUAN DE SAHAGÚN EN SALAMANCA",
       "titulo_confianza": 86.4
     },
     {
@@ -60,7 +60,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "fe Jacques Soustelle / LOS MAYAS / 01492 / INTOW",
-      "titulo": "fe Jacques Soustelle LOS MAYAS",
+      "titulo": "LOS MAYAS",
       "titulo_confianza": 98.2
     },
     {
@@ -104,7 +104,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Caminos terrestres / al cielo / Contribución al estudio / del fenómeno romero / AL OKINACION / SANTUARIO / DE LA / VIRGEN DE / GUADALUPE / Beatriz Barba de Piña Chán / Coordinadora / COLECCIÓN CIENTÍFICA",
-      "titulo": "SANTUARIO",
+      "titulo": "Caminos terrestres al cielo: Contribución al estudio del fenómeno romero",
       "titulo_confianza": 98.6
     },
     {
@@ -115,7 +115,7 @@
       "rotacion": 90,
       "rotacion_confianza": "alta",
       "texto_ocr": "VI / SAL N / DE ARTE / Grupo Financiero / BBVA Bancomer",
-      "titulo": "SAL N DE ARTE",
+      "titulo": "VI SALÓN DE ARTE",
       "titulo_confianza": 90.6
     },
     {
@@ -126,7 +126,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Roberto García Moll / ANALISIS DE LOS MATERIALES ARQUEOLOGICOS / DE LA CUEVA DEL TEXCAL PUERIC / 56 / COLECCION / CIENTIFICA / Arqueología",
-      "titulo": "ANALISIS DE LOS MATERIALES ARQUEOLOGICOS DE LA CUEVA DEL TEXCAL PUERIC",
+      "titulo": "ANALISIS DE LOS MATERIALES ARQUEOLOGICOS DE LA CUEVA DEL TEXCAL, PUEBLA",
       "titulo_confianza": 98.5
     },
     {
@@ -137,7 +137,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Programa de Prevenció / de Desastres en Materia / de Patrimonio Cultural / Instituto Nacional de Antropología e Historia / Coordinación Nacional de Centros INAH",
-      "titulo": "Programa de Prevenció de Desastres en Materia de Patrimonio Cultural",
+      "titulo": "Programa de Prevención de Desastres en Materia de Patrimonio Cultural",
       "titulo_confianza": 98.9
     },
     {
@@ -181,7 +181,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "CENTRO DE INVESTIGACIONES Y ESTUDIOS / SUPERIORES EN ANTROPOLOGIA SOCIAL / DE OCCIDENTE / MAESTRIA Y ANTROPOLOGIA SOCIAL / CIESAS / GUARDIANES Y MONEROS / PATRIMONIO ARQUEOLOGICO Y SUPERVIVENCIA / CAMPESINA EN EL SUR DE NAYARIT / TE S S / QUE PARA OSTENER EL TITULO DE / MAESTRO EN ANTROPOLOGIA SOCIAL / N / GABRIELA CARCIA MORENO / DIRECTOR DE TESIS IS VAZQUEZ LEON / ASESORA DE TEST A PATRICIA SAFA / GUADALAJARA JALISCO / SEPTIEMBRE DE 2000",
-      "titulo": "MAESTRIA Y ANTROPOLOGIA SOCIAL CIESAS",
+      "titulo": "GUARDIANES Y MONEROS: PATRIMONIO ARQUEOLOGICO Y SUPERVIVENCIA CAMPESINA EN EL SUR DE NAYARIT",
       "titulo_confianza": 93.3
     },
     {
@@ -236,7 +236,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Ramón Dacal Moura / Manual Rivero de la Calla / ABORIGEN ARQUEOLOGÍA DE CUBA www / UNUD 0 0 0 0",
-      "titulo": "ABORIGEN ARQUEOLOGÍA DE CUBA www",
+      "titulo": "ARQUEOLOGÍA ABORIGEN DE CUBA",
       "titulo_confianza": 94.4
     },
     {
@@ -258,7 +258,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "ANCIENT WALLS / Indian Ruins of the Southwest / Chuck Place / with interpretive text / by Susan Lamb",
-      "titulo": "ANCIENT WALLS",
+      "titulo": "ANCIENT WALLS: Indian Ruins of the Southwest",
       "titulo_confianza": 98.8
     },
     {
@@ -269,7 +269,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "CEMPOALA / LUGAR DE VEINTE INTE A AGUAS",
-      "titulo": "CEMPOALA",
+      "titulo": "CEMPOALA: LUGAR DE VEINTE AGUAS",
       "titulo_confianza": 91.1
     },
     {
@@ -302,7 +302,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "juergen k brueggemann / ASPECTOS / FUNDAMENTALES / DE LA / INVESTIGACION / ARQUEOLOGICA / Arqueología / 107 COLECCION / CIENTIFICA",
-      "titulo": "ASPECTOS FUNDAMENTALES",
+      "titulo": "ASPECTOS FUNDAMENTALES DE LA INVESTIGACION ARQUEOLOGICA",
       "titulo_confianza": 98.9
     }
   ],

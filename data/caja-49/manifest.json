@@ -27,7 +27,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "Fernando Los indios / Benítez de México / 01 / ERA",
-      "titulo": "Fernando Los indios Benítez de México",
+      "titulo": "Los indios de México",
       "titulo_confianza": 97.9
     },
     {
@@ -49,7 +49,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "U SONORA / D / RAZOS / NE / NECESITATIOS AGUA / H / Adolfo / Orive / Alba",
-      "titulo": "U SONORA RAZOS",
+      "titulo": "la irrigación en méxico",
       "titulo_confianza": 93.3
     },
     {
@@ -82,7 +82,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "REGIONES ISSN 0188-9311 / Revista Interdisciplinaria en Estudios Regionales / Vol II No. 5 Agosto Noviembre 1994 20.00 / Industria / YN laborales uevas relaciones / Mitos y realidades del control total de calidad / nicolás nava nava / Sistemas de calidad evolución alcances y limitaciones / jorge alberto bojalil soto / Marco teórico de la gestión dinámica de calidad / jorge alberto bojalil soto / Exploración descriptiva del trabajo realizado en talleres / de reflexión y análisis orientados al desarrollo de personal / gilberto sánchez partida juan felipe soto núñez",
-      "titulo": "Industria YN laborales uevas relaciones",
+      "titulo": "REGIONES: Industria y Nuevas relaciones laborales",
       "titulo_confianza": 96.3
     },
     {
@@ -148,7 +148,7 @@
       "rotacion": 0,
       "rotacion_confianza": "alta",
       "texto_ocr": "La casa / una aproximación / VÍCTOR MANUEL ORTIZ",
-      "titulo": "La casa",
+      "titulo": "La casa, una aproximación",
       "titulo_confianza": 98.8
     },
     {

@@ -32,7 +32,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "1936 / M EX Ro / MUSEO REGIONAL DE QUERETARO / 70 AÑOS",
-      "titulo": "M EX Ro",
+      "titulo": "1936. MUSEO REGIONAL DE QUERÉTARO, 70 AÑOS",
       "titulo_confianza": 63.7
     },
     {
@@ -43,7 +43,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "ARTES / DE MEXICO / VISIONES DE GUADALUPE / Bowers Museum of Cultural Art Santa Ana California",
-      "titulo": "ARTES",
+      "titulo": "ARTES DE MEXICO: VISIONES DE GUADALUPE",
       "titulo_confianza": 97.2
     },
     {
@@ -65,7 +65,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "DIVULGACIÓN / LOS PUEBLOS INDÍGENAS DE LA / HUASTECA / Y EL SEMIDESIERTO / QUERETANO / ATLAS ETNOGRÁFICO / Julieta Valle Esquivel / Diego Prieto Hernández / Beatriz Utrilla Sarmiento / coordinadores",
-      "titulo": "HUASTECA Y EL SEMIDESIERTO QUERETANO",
+      "titulo": "LOS PUEBLOS INDÍGENAS DE LA HUASTECA Y EL SEMIDESIERTO QUERETANO: ATLAS ETNOGRÁFICO",
       "titulo_confianza": 97.7
     },
     {
@@ -76,7 +76,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "MESOAMERICA / AFTER THE DECLINE / OF / TEOTIHUACAN / A.D. 700-900",
-      "titulo": "MESOAMERICA",
+      "titulo": "MESOAMERICA AFTER THE DECLINE OF TEOTIHUACAN A.D. 700-900",
       "titulo_confianza": 98.4
     },
     {
@@ -87,7 +87,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "perador Carlo quinto / cô vertiero alos indi / os de la lucua Espa / na élégua Mexica / na y Española / LOS DIÁLOGOS DE 1524 / SEGÚN DE SAHAGÚN EL TEXTO Y SUS DE FRAY COLABORADORES BERNARDINO / INDÍGENAS / EDICIÓN PALEOGRAFÍA FACSIMILAR VERSIÓN DEL DEL MANUSCRITO NAHUATL ORIGINAL ESTUDIO / Y NOTAS DE / MIGUEL LEÓN PORTILLA / UNIVERSIDAD NACIONAL AUTÓNOMA DE MÉXICO / FUNDACIÓN DE INVESTIGACIONES SOCIALES A.C.",
-      "titulo": "perador Carlo quinto cô vertiero alos indi os de la lucua Espa na élégua Mexica",
+      "titulo": "LOS DIÁLOGOS DE 1524 SEGÚN EL TEXTO DE FRAY BERNARDINO DE SAHAGÚN Y SUS COLABORADORES INDÍGENAS",
       "titulo_confianza": 84.5
     },
     {
@@ -98,7 +98,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "EL CÓPORO / Una antigua ciudad bajo la nopalera Ancient City beneath the Cactus Groves / Carlos Alberto Torreblanca Padilla 1271 / Traducción de John O'Shea / T",
-      "titulo": "EL CÓPORO",
+      "titulo": "EL CÓPORO: Una antigua ciudad bajo la nopalera",
       "titulo_confianza": 93.7
     },
     {
@@ -175,7 +175,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Estudios / del / Hombre / Número 7 / 1998 / Ensayos sobre / alimentación y culinaria / Isabel G. Turmo Igor de Garine Aída Kanafani Vito Teti / Joan J. Pujadas Salvatore D'Onofrio Dominique Fournier / Amado Millán F. Xavier Medina Ricardo Ávila Ma Teresa Ruiz / Annie Hubert Carlos M. Assad Peter Hubbard Daria Deraga / UNIVERSIDAD DE GUADALAJARA / Centro Universitario de Ciencias Sociales y Humanidades / DEPARTAMENTO DE ESTUDIOS DEL HOMBRE",
-      "titulo": "Estudios",
+      "titulo": "Estudios del Hombre, Número 7: Ensayos sobre alimentación y culinaria",
       "titulo_confianza": 96.8
     },
     {
@@ -186,7 +186,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Año Abril 2 Junio No. Andares 13 2018 / 35 / Sitios / emblemáticos / del estado de Guanajuato / H / e",
-      "titulo": "Sitios emblemáticos",
+      "titulo": "Andares: Sitios emblemáticos del estado de Guanajuato",
       "titulo_confianza": 97.0
     },
     {
@@ -197,7 +197,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "Año Abril 2 Junio No. Andares 13 2018 / Sitios / emblemáticos / del estado de Guanajuato / H",
-      "titulo": "Sitios emblemáticos",
+      "titulo": "Andares: Sitios emblemáticos del estado de Guanajuato",
       "titulo_confianza": 95.3
     },
     {
@@ -208,7 +208,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "2.3.5 / 2016 / Andares / B / BULZALEZ LOPEZ NETOS / MALE HIJOS / SUS / Usos / costumbres y patrimonios / funerarios / en Guanajuato / H",
-      "titulo": "Andares",
+      "titulo": "Andares: Usos, costumbres y patrimonios funerarios en Guanajuato",
       "titulo_confianza": 73.2
     },
     {
@@ -219,7 +219,7 @@
       "rotacion": 180,
       "rotacion_confianza": "alta",
       "texto_ocr": "abre 2016 / Andares / HUNZLL EZ LOPEZ NETOS / MAKE HIJOS / SUS / Usos / costumbres y patrimonios / funerarios / en Guanajuato / H",
-      "titulo": "Andares",
+      "titulo": "Andares: Usos, costumbres y patrimonios funerarios en Guanajuato",
       "titulo_confianza": 67.5
     },
     {
